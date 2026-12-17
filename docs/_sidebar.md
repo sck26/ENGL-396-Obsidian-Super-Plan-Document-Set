@@ -1,4 +1,4 @@
-- [About](/)
+- [**About**](/)
 
 - Core Features – Users
   - [Core Features and Planning](document1.md)
@@ -27,4 +27,4 @@
   - [Local Data and Interface Reference](document6-part2.md)
   - [Development Commands and Limitations](document6-part3.md)
 
-- [FAQ](document7.md)
+- [**FAQ**](document7.md)
