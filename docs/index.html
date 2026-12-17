@@ -1,37 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <title>Obsidian Super Plan Documentation</title>
   <meta name="description" content="Obsidian Super Plan Documentation">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
+  <!-- Docsify Themes -->
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/vue.min.css">
 
   <style>
-    /* Documentation Images */
-  .markdown-section img:not([src$="logo.png"]) {
-    border: 2px solid #c4b5fd;
-    border-radius: 10px;
-    padding: 10px;
-    background-color: #faf8ff;
-    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.08);
-    max-width: 100%;
-    box-sizing: border-box;
-  }
+    /* ========================================
+       THEME COLORS
+    ======================================== */
 
-  /* Figure Captions */
-  .markdown-section p[align="center"] em {
-    font-size: 14px;
-    color: #64748b;
-  }
-    /* Theme Colors */
     :root {
       --theme-color: #7c3aed !important;
+      --primary-purple: #7c3aed;
+      --dark-purple: #5b21b6;
+      --medium-purple: #6d28d9;
+      --light-purple: #ede9fe;
+      --purple-border: #ddd0f5;
+      --purple-background: #faf8ff;
+      --purple-hover: #f1e8ff;
+      --body-text: #34495e;
+      --check-green: #16a34a;
+      --check-text: #15803d;
+      --check-background: #f0fdf4;
     }
 
-    /* Main Content */
+
+    /* ========================================
+       MAIN CONTENT AND TYPOGRAPHY
+    ======================================== */
+
     .markdown-section {
       width: 90% !important;
       max-width: 1100px !important;
@@ -45,7 +48,7 @@
       text-align: center;
       margin-bottom: 30px;
       padding-bottom: 15px;
-      border-bottom: 2px solid #ddd0f5;
+      border-bottom: 2px solid var(--purple-border);
     }
 
     .markdown-section h2 {
@@ -53,26 +56,36 @@
     }
 
     .markdown-section p,
-  .markdown-section li {
-    font-size: 18px;
-    line-height: 1.8;
-  }
-
-  .markdown-section p {
-    margin-bottom: 24px;
-  }
-
-  .markdown-section li {
-    margin-bottom: 8px;
-  }
-
-    .markdown-section a {
-      color: #7c3aed;
+    .markdown-section li {
+      font-size: 18px;
+      line-height: 1.8;
     }
 
-    /* Sidebar */
+    .markdown-section p {
+      margin-bottom: 24px;
+    }
+
+    .markdown-section li {
+      margin-bottom: 8px;
+    }
+
+    .markdown-section a {
+      color: var(--primary-purple);
+    }
+
+    .markdown-section hr {
+      border: 0;
+      border-top: 1px solid var(--purple-border);
+      margin: 35px 0;
+    }
+
+
+    /* ========================================
+       SIDEBAR NAVIGATION
+    ======================================== */
+
     .sidebar {
-      background-color: #faf8ff;
+      background-color: var(--purple-background);
       border-right: 1px solid #e5dff0;
     }
 
@@ -82,39 +95,156 @@
     }
 
     .sidebar-nav li.active > a {
-      color: #7c3aed !important;
-      border-right-color: #7c3aed !important;
+      color: var(--primary-purple) !important;
+      border-right-color: var(--primary-purple) !important;
       font-weight: 600;
     }
 
     .sidebar-nav a:hover {
-      color: #7c3aed !important;
+      color: var(--primary-purple) !important;
     }
 
+
+    /* ========================================
+       DOCUMENTATION IMAGES AND CAPTIONS
+    ======================================== */
+
+    .markdown-section img:not([src$="logo.png"]) {
+      border: 2px solid #c4b5fd;
+      border-radius: 10px;
+      padding: 10px;
+      background-color: var(--purple-background);
+      box-shadow: 0 4px 12px rgba(124, 58, 237, 0.08);
+      max-width: 100%;
+      height: auto;
+      box-sizing: border-box;
+    }
+
+    .markdown-section p[align="center"] em {
+      font-size: 14px;
+      color: #64748b;
+    }
+
+
+    /* ========================================
+       INLINE CODE AND TERMINAL COMMANDS
+    ======================================== */
+
     .markdown-section :not(pre) > code {
-      color: #5b21b6;
-      background-color: #ede9fe;
+      color: var(--dark-purple);
+      background-color: var(--light-purple);
       font-size: 0.9em;
       border-radius: 4px;
       padding: 3px 6px;
+      overflow-wrap: anywhere;
     }
-    /* Verification Checks */
-.markdown-section .check-box {
-  border-left: 4px solid #16a34a;
-  background-color: #f0fdf4;
-  padding: 16px 20px;
-  border-radius: 0 8px 8px 0;
-  margin: 24px 0;
-  color: #34495e;
-  font-size: 18px;
-  line-height: 1.8;
-}
 
-.markdown-section .check-box strong {
-  color: #15803d;
-}
+    .markdown-section pre {
+      border: 1px solid var(--purple-border);
+      border-radius: 8px;
+      overflow-x: auto;
+    }
 
-    /* Homepage Cards */
+
+    /* ========================================
+       NOTES AND IMPORTANT INFORMATION
+    ======================================== */
+
+    .markdown-section blockquote {
+      border-left: 4px solid var(--primary-purple);
+      background-color: #f5f0ff;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      color: var(--body-text);
+    }
+
+    .markdown-section blockquote p {
+      margin: 0;
+    }
+
+    .markdown-section blockquote strong {
+      color: var(--medium-purple);
+    }
+
+
+    /* ========================================
+       CHECKS AND VERIFICATION BOXES
+    ======================================== */
+
+    .markdown-section .check-box {
+      border-left: 4px solid var(--check-green);
+      background-color: var(--check-background);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      color: var(--body-text);
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .markdown-section .check-box strong {
+      color: var(--check-text);
+    }
+
+
+    /* ========================================
+       REFERENCE TABLES
+    ======================================== */
+
+    .markdown-section table {
+      display: table;
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0 32px;
+      font-size: 16px;
+      line-height: 1.6;
+      border: 1px solid var(--purple-border);
+    }
+
+    .markdown-section table th {
+      background-color: var(--light-purple);
+      color: var(--dark-purple);
+      text-align: left;
+      font-weight: 600;
+      padding: 14px 16px;
+      border: 1px solid var(--purple-border);
+    }
+
+    .markdown-section table td {
+      padding: 12px 16px;
+      border: 1px solid var(--purple-border);
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+
+    .markdown-section table td:first-child {
+      width: 30%;
+    }
+
+    .markdown-section table td code {
+      white-space: normal;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .markdown-section table tbody tr:nth-child(odd) {
+      background-color: #ffffff;
+    }
+
+    .markdown-section table tbody tr:nth-child(even) {
+      background-color: var(--purple-background);
+    }
+
+    .markdown-section table tbody tr:hover {
+      background-color: var(--purple-hover);
+    }
+
+
+    /* ========================================
+       HOMEPAGE NAVIGATION CARDS
+    ======================================== */
+
     .markdown-section .home-cards {
       display: flex !important;
       flex-wrap: wrap;
@@ -129,36 +259,40 @@
       padding: 24px;
       box-sizing: border-box;
       background-color: #faf7ff;
-      border: 2px solid #ddd0f5;
+      border: 2px solid var(--purple-border);
       border-radius: 12px;
       text-decoration: none !important;
       transition: all 0.2s ease;
     }
 
     .markdown-section .home-card:hover {
-      border-color: #7c3aed;
-      background-color: #f1e8ff;
+      border-color: var(--primary-purple);
+      background-color: var(--purple-hover);
       transform: translateY(-3px);
-      box-shadow: 0 4px 15px #7c3aed15;
+      box-shadow: 0 4px 15px rgba(124, 58, 237, 0.08);
     }
 
     .markdown-section .home-card h3 {
-      color: #7c3aed;
+      color: var(--primary-purple);
       font-size: 23px;
       margin: 0 0 12px;
     }
 
     .markdown-section .home-card p {
-      color: #34495e;
+      color: var(--body-text);
       font-size: 16px;
     }
 
     .markdown-section .home-card span {
-      color: #6d28d9;
+      color: var(--medium-purple);
       font-weight: 600;
     }
 
-    /* FAQ Card */
+
+    /* ========================================
+       HOMEPAGE FAQ CARD
+    ======================================== */
+
     .markdown-section .faq-card {
       background-color: #f5f0ff;
       padding: 20px;
@@ -167,12 +301,103 @@
     }
 
     .markdown-section .faq-card a {
-      color: #6d28d9;
+      color: var(--medium-purple);
       font-weight: 600;
     }
 
-    /* Mobile Formatting */
+
+    /* ========================================
+       EXPANDABLE FAQ QUESTIONS
+    ======================================== */
+
+    .markdown-section .faq-item {
+      border: 1px solid var(--purple-border);
+      border-radius: 10px;
+      margin: 14px 0;
+      background-color: var(--purple-background);
+      overflow: hidden;
+    }
+
+    .markdown-section .faq-item summary {
+      padding: 18px 22px;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.6;
+      color: var(--dark-purple);
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .markdown-section .faq-item summary::marker {
+      color: var(--primary-purple);
+    }
+
+    .markdown-section .faq-item summary:hover {
+      background-color: var(--purple-hover);
+    }
+
+    .markdown-section .faq-item[open] {
+      border-color: #a78bfa;
+    }
+
+    .markdown-section .faq-item[open] summary {
+      background-color: var(--light-purple);
+      border-bottom: 1px solid var(--purple-border);
+    }
+
+    .markdown-section .faq-answer {
+      background-color: #ffffff;
+      padding: 20px 22px;
+      color: var(--body-text);
+    }
+
+    .markdown-section .faq-answer p {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .markdown-section .faq-answer code {
+      overflow-wrap: anywhere;
+      white-space: normal;
+    }
+
+
+    /* ========================================
+       ACCESSIBILITY
+    ======================================== */
+
+    .markdown-section a:focus-visible,
+    .sidebar-nav a:focus-visible {
+      outline: 3px solid var(--primary-purple);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .markdown-section .faq-item summary:focus-visible {
+      outline: 3px solid var(--primary-purple);
+      outline-offset: -4px;
+      border-radius: 10px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .markdown-section .faq-item summary,
+      .markdown-section .home-card {
+        transition: none;
+      }
+
+      .markdown-section .home-card:hover {
+        transform: none;
+      }
+    }
+
+
+    /* ========================================
+       MOBILE AND RESPONSIVE FORMATTING
+    ======================================== */
+
     @media screen and (max-width: 768px) {
+
       .markdown-section {
         width: 95% !important;
         padding: 30px 20px;
@@ -182,7 +407,9 @@
         font-size: 28px;
       }
 
-      .markdown-section p {
+      .markdown-section p,
+      .markdown-section li,
+      .markdown-section .check-box {
         font-size: 16px;
       }
 
@@ -193,31 +420,39 @@
       .markdown-section .home-card {
         min-width: 0;
       }
+
+      .markdown-section table {
+        font-size: 14px;
+      }
+
+      .markdown-section table td,
+      .markdown-section table th {
+        padding: 8px 10px;
+        overflow-wrap: anywhere;
+      }
+
+      .markdown-section .faq-item summary {
+        font-size: 16px;
+        padding: 16px;
+      }
+
+      .markdown-section .faq-answer {
+        padding: 16px;
+      }
+
+      .markdown-section .faq-answer p {
+        font-size: 16px;
+      }
     }
-
-    /* Instruction Notes */
-.markdown-section blockquote {
-  border-left: 4px solid #7c3aed;
-  background-color: #f5f0ff;
-  padding: 16px 20px;
-  border-radius: 0 8px 8px 0;
-  margin: 24px 0;
-  color: #34495e;
-}
-
-.markdown-section blockquote p {
-  margin: 0;
-}
-
-.markdown-section blockquote strong {
-  color: #6d28d9;
-}
   </style>
 </head>
 
 <body>
+
+  <!-- Docsify Application -->
   <div id="app"></div>
 
+  <!-- Docsify Configuration -->
   <script>
     window.$docsify = {
       name: 'Obsidian Super Plan',
@@ -231,5 +466,6 @@
 
   <!-- Docsify Resource -->
   <script src="//cdn.jsdelivr.net/npm/docsify@5"></script>
+
 </body>
 </html>
