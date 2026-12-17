@@ -1,7 +1,5 @@
 # Creating and Managing Schedules
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Creating Your First Daily Schedule
 
 Another feature of Obsidian Super Plan is the **planning table**. Planning tables enable you to schedule activities for specific time blocks and allocate time to each task. Unlike a conventional to-do list, the planning table shows your full daily schedule.

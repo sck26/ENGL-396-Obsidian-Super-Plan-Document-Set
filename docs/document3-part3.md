@@ -1,7 +1,5 @@
 # Tracking Daily Activities
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Tracking Daily Activities
 
 After setting up your planning table, you can monitor your activities using **Plan Tracker**, which displays your current activity in the Obsidian status bar.

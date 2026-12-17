@@ -1,7 +1,5 @@
 # Navigating Obsidian Super Plan
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Introduction
 
 Obsidian Super Plan is a free and open source Obsidian plugin which allows you to schedule your daily tasks, manage your time and track your productivity. It makes use of the note taking and planning functionality that Obsidian provides.

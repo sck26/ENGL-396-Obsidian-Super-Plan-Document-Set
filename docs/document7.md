@@ -1,7 +1,5 @@
 # Frequently Asked Questions
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Installation and Setup
 
 <details class="faq-item">

@@ -1,7 +1,5 @@
 # Development Commands and Limitations
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Development Commands Reference
 
 Development commands are defined within `package.json`. Such commands are executed through a Node.js compatible environment along with the project’s package manager.

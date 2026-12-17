@@ -1,7 +1,5 @@
 # Developer Technical Reference
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Introduction
 
 Obsidian Super Plan is an open-source plugin that runs within Obsidian to provide daily planning and productivity tracking. It uses the Obsidian Plugin API to build these features.

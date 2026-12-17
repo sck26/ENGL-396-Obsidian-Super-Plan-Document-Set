@@ -1,7 +1,5 @@
 # User Interface and Development Environment
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## User Interface Components and the DOM
 
 The UI is constructed at the front-end using Super Plan HTML and CSS to Obsidian’s **Document Object Model (DOM)**. DOM refers to the graphical representation of application windows which allows JavaScript to manipulate the contents within the windows dynamically without having to reload the whole application.

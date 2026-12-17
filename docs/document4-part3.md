@@ -1,7 +1,5 @@
 # Building and Testing the Plugin
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Building and Testing Changes to the Plugin
 
 If there is an update on the source code whereby the code for integrating the plugin into the app is done, then it is time to test and implement those changes. The Obsidian platform runs the JavaScript code of the plugin; therefore, the changes done need to be compiled from the TypeScript source code.

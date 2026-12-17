@@ -1,7 +1,5 @@
 # Developing with Obsidian Super Plan
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Introduction
 
 Obsidian Super Plan is an open source plugin that works in Obsidian and provides planning and productivity features. This plugin uses Obsidian's features to help users plan their activities, manage their time, and measure their productivity.

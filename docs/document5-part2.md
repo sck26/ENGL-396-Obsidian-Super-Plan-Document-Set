@@ -1,7 +1,5 @@
 # Tracking and Troubleshooting Reference
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Plan Tracker Reference
 
 The **Plan Tracker** is located in the status bar situated at the bottom part of the application screen. Information regarding the activities is shown by the Plan Tracker if Super Plan identifies some activities being performed. Some of the features of the Plan Tracker are:

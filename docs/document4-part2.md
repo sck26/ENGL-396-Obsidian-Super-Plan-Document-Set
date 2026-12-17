@@ -1,7 +1,5 @@
 # Planning Data and UI Integration
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Inspecting Local Planning Data and Settings
 
 Before integrating Super Plan into the external program, you should know where the planning information from Super Plan is located. In particular, the daily plan is saved in the Obsidian vault as a Markdown file by the plugin. You can use the information to get the activity name, time when it started, and its duration.

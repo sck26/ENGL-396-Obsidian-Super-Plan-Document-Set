@@ -1,7 +1,5 @@
 # Local Data and Interface Reference
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Local Data and Configuration Reference
 
 Super Plan makes use of the user's existing Obsidian vault to store daily planning information. The daily plans are saved as Markdown files, while the settings of the plugin can be saved in a JSON file. The table below goes over the different files and folders used to store this information.

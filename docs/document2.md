@@ -1,7 +1,5 @@
 # Technical Architecture for Developers
 
-*By Sathvik Kotapati & Muhammad Zaidi*
-
 ## Introduction
 
 While most users interact with Super Plan through its tables and timers, developers and open-source contributors need to understand how the plugin works internally. The following description of the internal architecture of the plugin intended for developers and advanced users of Obsidian is based on certain understanding of JavaScript, TypeScript and GitHub. This description is aimed at showing the architecture of the plugin, the work of its data processing, its interaction with API and the tools necessary for manipulation with the source code.
