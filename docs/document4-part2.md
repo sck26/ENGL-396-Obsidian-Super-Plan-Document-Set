@@ -18,7 +18,7 @@ Follow these steps to locate and examine the planning data needed for your devel
 The information collected from the planning that is in Markdown files can be used for creating events through an external application such as Google Calendar. The configuration settings available in `data.json` will be helpful in identifying the location of the planning files.
 
 <p align="center">
-  <img src="images/dev-planning-data.png" alt="Obsidian Super Plan local planning data and plugin configuration files" width="700">
+  <img src="images/Screenshot 2026-12-16 at 7.02.10 PM.png" alt="Obsidian Super Plan local planning data and plugin configuration files" width="700">
 </p>
 
 <p align="center">
@@ -51,7 +51,7 @@ To examine the interface components, follow these steps:
 </div>
 
 <p align="center">
-  <img src="images/dev-interface-components.png" alt="Obsidian Super Plan user interface components displaying planning and tracking information" width="700">
+  <img src="images/Screenshot 2026-12-16 at 7.09.37 PM.png" alt="Obsidian Super Plan user interface components displaying planning and tracking information" width="700">
 </p>
 
 <p align="center">

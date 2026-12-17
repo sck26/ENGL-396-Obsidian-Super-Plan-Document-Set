@@ -17,11 +17,7 @@ Super Plan makes use of the user's existing Obsidian vault to store daily planni
 For example, if a user creates a daily plan for November 13, 2026, the file could be saved as `2026-11-13.md` within the Daily Plans folder. The location and name of the file depend on the settings chosen by the user.
 
 <p align="center">
-  <img src="images/dev-ref-planning-data.png" alt="Obsidian Super Plan daily planning information" width="700">
-</p>
-
-<p align="center">
-  <img src="images/dev-ref-plugin-settings.png" alt="Obsidian Super Plan plugin configuration settings" width="450">
+  <img src="images/Screenshot 2026-12-16 at 7.17.34 PM.png" alt="Obsidian Super Plan daily planning information" width="700">
 </p>
 
 <p align="center">
@@ -42,7 +38,7 @@ The main way users interact with Super Plan is through the planning table, where
 | **Plugin Settings** | Allows users to change their planning folder, date format, and activity tracking preferences |
 
 <p align="center">
-  <img src="images/dev-ref-interface.png" alt="Obsidian Super Plan planning table and Mini-Tracker user interface components" width="700">
+  <img src="images/Screenshot 2026-12-08 at 5.12.46 PM.png" alt="Obsidian Super Plan planning table and Mini-Tracker user interface components" width="700">
 </p>
 
 <p align="center">

@@ -40,7 +40,7 @@ The GitHub repository for Obsidian Super Plan contains the source code along wit
 | `README.md` | Provides information on how to install and use the plugin |
 
 <p align="center">
-  <img src="images/dev-ref-repository.png" alt="Obsidian Super Plan source code and configuration files displayed on GitHub" width="550">
+  <img src="images/Screenshot 2026-12-08 at 5.05.22 PM.png" alt="Obsidian Super Plan source code and configuration files displayed on GitHub" width="550">
 </p>
 
 <p align="center">
@@ -65,7 +65,7 @@ The `manifest.json` file contains basic information about Super Plan that Obsidi
 | `isDesktopOnly` | Set to false, meaning the plugin is not restricted to desktop devices |
 
 <p align="center">
-  <img src="images/dev-ref-manifest.png" alt="Obsidian Super Plan manifest.json file containing plugin identification and version information" width="700">
+  <img src="images/Screenshot 2026-12-16 at 6.59.25 PM.png" alt="Obsidian Super Plan manifest.json file containing plugin identification and version information" width="700">
 </p>
 
 <p align="center">

@@ -14,7 +14,7 @@ The **Plan Tracker** is located in the status bar situated at the bottom part of
 The Plan Tracker identifies daily planning information using the folder and note format which are configured in the plugin settings.
 
 <p align="center">
-  <img src="images/ref-plan-tracker.png" alt="Obsidian Super Plan Plan Tracker displaying activity information in the status bar" width="450">
+  <img src="images/Screenshot 2026-12-16 at 7.13.35 PM.png" alt="Obsidian Super Plan Plan Tracker displaying activity information in the status bar" width="450">
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ The **Mini-Tracker** is a separate window that displays information about the cu
 The Mini-Tracker can be enabled using the **Enable Mini Tracker** option in the plugin settings.
 
 <p align="center">
-  <img src="images/ref-mini-tracker.png" alt="Obsidian Super Plan Mini-Tracker displaying activity information in a floating window" width="700">
+  <img src="images/Screenshot 2026-12-16 at 7.14.15 PM.png" alt="Obsidian Super Plan Mini-Tracker displaying activity information in a floating window" width="700">
 </p>
 
 <p align="center">

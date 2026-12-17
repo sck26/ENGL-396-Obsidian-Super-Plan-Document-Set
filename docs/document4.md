@@ -51,7 +51,7 @@ The repository should now be accessible locally, including the source code and c
 </div>
 
 <p align="center">
-  <img src="images/dev-environment.png" alt="Obsidian Super Plan source code and project files in the development environment" width="700">
+  <img src="images/Screenshot 2026-12-16 at 6.57.42 PM.png" alt="Obsidian Super Plan source code and project files in the development environment" width="700">
 </p>
 
 <p align="center">
@@ -82,7 +82,7 @@ Follow these steps to locate the source code and configuration files relevant to
 </div>
 
 <p align="center">
-  <img src="images/dev-configuration.png" alt="Obsidian Super Plan configuration files showing plugin metadata and development settings" width="700">
+  <img src="images/Screenshot 2026-12-16 at 6.59.25 PM.png" alt="Obsidian Super Plan configuration files showing plugin metadata and development settings" width="700">
 </p>
 
 <p align="center">

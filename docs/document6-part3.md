@@ -41,7 +41,7 @@ The `.github/workflows/build.yml` file contains the configuration for the build 
 The build process includes configuration of checking out the source code, configuring Node.js, installing the dependencies, and building the application.
 
 <p align="center">
-  <img src="images/dev-ref-build-workflow.png" alt="Obsidian Super Plan GitHub Actions build workflow configuration" width="800">
+  <img src="images/Screenshot 2026-12-16 at 7.20.26 PM.png" alt="Obsidian Super Plan GitHub Actions build workflow configuration" width="800">
 </p>
 
 <p align="center">

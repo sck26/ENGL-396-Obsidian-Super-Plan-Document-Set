@@ -41,7 +41,7 @@ To build and test the plugin, follow these steps:
 </div>
 
 <p align="center">
-  <img src="images/dev-build-testing.png" alt="Building Obsidian Super Plan and testing the modified plugin in a development vault" width="700">
+  <img src="images/Screenshot 2026-12-16 at 7.10.21 PM.png" alt="Building Obsidian Super Plan and testing the modified plugin in a development vault" width="700">
 </p>
 
 <p align="center">

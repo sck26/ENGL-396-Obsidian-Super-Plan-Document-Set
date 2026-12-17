@@ -27,7 +27,7 @@ The table also consists of the total time column that is used to display the inf
 A new table includes a starting row and an **END** row. Do not remove the **END** entry. The user is allowed to perform activities within these rows.
 
 <p align="center">
-  <img src="images/ref-planning-table.png" alt="Obsidian Super Plan planning table showing activity columns and scheduled information" width="700">
+  <img src="images/Screenshot 2026-12-08 at 5.11.37 PM.png" alt="Obsidian Super Plan planning table showing activity columns and scheduled information" width="700">
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@ Super Plan provides several settings to control how daily planning notes are ide
 For example, the user can decide that the name of the daily note folder will be "Daily Plans," and the format of the note be "YYYY-MM-DD." Thus, using these two pieces of information, Super Plan would be able to recognize notes with names like "2026-11-13."
 
 <p align="center">
-  <img src="images/ref-plugin-settings.png" alt="Obsidian Super Plan settings for daily planning and activity tracking" width="650">
+  <img src="images/Screenshot 2026-12-16 at 7.11.47 PM.png" alt="Obsidian Super Plan settings for daily planning and activity tracking" width="650">
 </p>
 
 <p align="center">
